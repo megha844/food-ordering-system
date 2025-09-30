@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+</head>
+<body>
+    <h1>Booking</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required><br>
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time" required><br>
+        <label for="number_of_guests">Number of Guests:</label>
+        <input type="number" id="number_of_guests" name="number_of_guests" required><br>
+        <label for="special_requests">Special Requests:</label>
+        <textarea id="special_requests" name="special_requests"></textarea><br>
+        <button type="submit">Submit Booking</button>
+    </form>
+</body>
+</html> 
